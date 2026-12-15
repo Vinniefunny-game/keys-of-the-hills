@@ -63,7 +63,7 @@ header {
 }
 
 .logo-img {
-  height: 52px;
+  height: 68px;
   width: auto;
   border-radius: 8px;
 }
@@ -74,7 +74,7 @@ header {
 }
 
 .logo {
-  font-size: 1.45rem;
+  font-size: 1.75rem;
   font-weight: 700;
   color: var(--primary);
   line-height: 1.1;
@@ -562,18 +562,15 @@ footer p { margin-top: 4px; opacity: 0.9; }
   border-radius: 4px;
 }
 @media (max-width: 600px) {
+  .logo-img { height: 60px; }
+  .logo { font-size: 1.5rem; }
+  .slogan { font-size: 0.85rem; }
   .top-bar .container {
     flex-direction: column;
     gap: 6px;
     align-items: flex-start;
   }
-  .top-left {
-    gap: 12px;
-  }
-  .lang-links {
-    margin-top: 4px;
-  }
-  .lang-links a {
-    margin-left: 8px;
-  }
+  .top-left { gap: 12px; }
+  .lang-links { margin-top: 4px; }
+  .lang-links a { margin-left: 8px; }
 }
