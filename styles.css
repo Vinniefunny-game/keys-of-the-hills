@@ -561,4 +561,19 @@ footer p { margin-top: 4px; opacity: 0.9; }
   padding: 2px 6px;
   border-radius: 4px;
 }
-.lang-links a:hover { background: #c8e6c9; color: #1b5e20; }
+@media (max-width: 600px) {
+  .top-bar .container {
+    flex-direction: column;
+    gap: 6px;
+    align-items: flex-start;
+  }
+  .top-left {
+    gap: 12px;
+  }
+  .lang-links {
+    margin-top: 4px;
+  }
+  .lang-links a {
+    margin-left: 8px;
+  }
+}
