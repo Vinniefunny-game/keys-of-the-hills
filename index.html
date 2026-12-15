@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keys of the Hills | Piano & Woodwind Lessons in Seven Hills</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <div class="logo-block">
+        <h1 class="logo">Keys of the Hills</h1>
+        <span class="tagline">Piano & woodwind for children</span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="piano.html">Piano</a>
+        <a href="woodwind.html">Woodwind</a>
+        <a href="#trial" class="btn-nav">Book Trial</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="eyebrow">Seven Hills · Home studio</span>
+          <h2>Piano and woodwind lessons children look forward to.</h2>
+          <p class="lead">Individual lessons in a quiet residential studio. Students travel to Seven Hills. $30 trial available.</p>
+          <div class="hero-actions">
+            <a href="#trial" class="btn">Book a $30 Trial</a>
+            <a href="piano.html" class="btn-secondary">See piano lessons</a>
+          </div>
+          <div class="hero-pills">
+            <span>One-to-one</span>
+            <span>Home studio</span>
+            <span>Piano & woodwind</span>
+          </div>
+        </div>
+        <div class="hero-media">
+          <!-- Replace this image or later swap for a video -->
+          <img src="https://images.pexels.com/photos/7521206/pexels-photo-7521206.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Child learning piano">
+          <!-- Future video placeholder:
+          <video controls poster="..." width="100%">
+            <source src="your-video.mp4" type="video/mp4">
+          </video>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="programs">
+      <div class="container">
+        <p class="section-label">Lessons</p>
+        <h2>Two clear starting points</h2>
+        <p class="section-sub">Choose piano or woodwind. Both are taught individually in the Seven Hills studio.</p>
+        <div class="program-grid">
+          <article class="program-card">
+            <img src="https://images.pexels.com/photos/8363747/pexels-photo-8363747.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Piano">
+            <div class="card-content">
+              <span class="pill">Piano</span>
+              <h3>Private piano lessons</h3>
+              <p>For young beginners. Focus on posture, simple pieces, and building confidence in a calm setting.</p>
+              <a href="piano.html" class="text-link">Learn more →</a>
+            </div>
+          </article>
+          <article class="program-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Oboe_Patricola_Artista_PT1.jpg" alt="Oboe">
+            <div class="card-content">
+              <span class="pill">Woodwind</span>
+              <h3>Oboe lessons</h3>
+              <p>Individual introduction to the oboe. Patient work on embouchure, tone, and first notes.</p>
+              <a href="woodwind.html" class="text-link">Learn more →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section class="why">
+      <div class="container">
+        <p class="section-label">Why families choose us</p>
+        <h2>Calm, personal, and focused on the child.</h2>
+        <div class="why-grid">
+          <div class="why-card">
+            <h3>Home studio setting</h3>
+            <p>Quiet residential environment in Seven Hills. No busy school atmosphere.</p>
+          </div>
+          <div class="why-card">
+            <h3>One-to-one attention</h3>
+            <p>Every lesson is individual. The pace matches the child.</p>
+          </div>
+          <div class="why-card">
+            <h3>$30 trial</h3>
+            <p>Try a single session before deciding. No commitment.</p>
+          </div>
+          <div class="why-card">
+            <h3>Piano & woodwind</h3>
+            <p>Specialist focus on both piano and oboe in the same studio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trial -->
+    <section id="trial" class="trial-section">
+      <div class="container">
+        <div class="trial-box">
+          <div class="trial-text">
+            <p class="section-label">Start with a trial</p>
+            <h2>Not sure which lesson fits? Try a $30 session.</h2>
+            <p>Most parents like to see how their child responds first. Choose piano or woodwind and we’ll confirm a time at the Seven Hills studio.</p>
+          </div>
+          <form class="trial-form" action="#" method="post">
+            <div class="form-group">
+              <label for="instrument">Instrument</label>
+              <select id="instrument" name="instrument" required>
+                <option value="">Select…</option>
+                <option value="piano">Piano</option>
+                <option value="woodwind">Woodwind (Oboe)</option>
+                <option value="unsure">Not sure yet</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="parent">Parent name</label>
+              <input type="text" id="parent" name="parent" required>
+            </div>
+            <div class="form-group">
+              <label for="child">Child’s name & age</label>
+              <input type="text" id="child" name="child" required>
+            </div>
+            <div class="form-group">
+              <label for="times">Preferred days / times</label>
+              <input type="text" id="times" name="times">
+            </div>
+            <div class="form-group">
+              <label for="contact">Email or phone</label>
+              <input type="text" id="contact" name="contact" required>
+            </div>
+            <div class="form-group">
+              <label for="notes">Any notes</label>
+              <textarea id="notes" name="notes" rows="3"></textarea>
+            </div>
+            <div class="honeypot">
+              <label for="website">Website</label>
+              <input type="text" id="website" name="website">
+            </div>
+            <button type="submit" class="btn">Send enquiry</button>
+          </form>
+        </div>
+        <p class="note">All enquiries are reviewed. You’ll receive a short confirmation once a suitable time is available.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <strong>Keys of the Hills</strong>
+        <p>Piano & woodwind lessons · Seven Hills, Western Sydney</p>
+      </div>
+      <div>
+        <p>Students travel to the home studio.<br>Address provided after booking.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
