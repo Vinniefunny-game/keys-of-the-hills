@@ -530,3 +530,22 @@ footer p { margin-top: 4px; opacity: 0.9; }
     grid-template-columns: 1fr;
   }
 }
+
+.top-bar {
+  background: #faf8f5;
+  padding: 6px 0;
+  font-size: 0.88rem;
+  border-bottom: 1px solid #eee;
+}
+.top-bar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.top-bar .phone {
+  font-weight: 600;
+  color: #1a365d;
+  text-decoration: none;
+}
+.top-bar .phone:hover { text-decoration: underline; }
+#google_translate_element { font-size: 0.85rem; }
