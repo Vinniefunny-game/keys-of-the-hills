@@ -392,10 +392,24 @@ nav a:hover { color: var(--primary); }
   margin-bottom: 8px;
 }
 
-.ameb-note {
-  font-size: 0.82rem;
-  color: var(--muted);
-  font-style: italic;
+.certs-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 32px;
+}
+
+.certs-gallery img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 700px) {
+  .certs-gallery {
+    grid-template-columns: 1fr;
+  }
 }
 .trial-section {
   background: linear-gradient(180deg, var(--sand) 0%, #f0f7f5 100%);
