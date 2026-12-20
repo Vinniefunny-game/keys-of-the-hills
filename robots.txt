@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vinniefunny-game.github.io/keys-of-the-hills/sitemap.xml
+Sitemap: https://keysofthehills.com.au/sitemap.xml
