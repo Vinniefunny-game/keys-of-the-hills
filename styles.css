@@ -58,7 +58,8 @@ img { max-width: 100%; }
 }
 
 .top-bar .phone,
-.contact-link {
+.contact-link,
+.studio-link {
   font-weight: 600;
   color: #2e7d32;
   text-decoration: none;
@@ -66,7 +67,8 @@ img { max-width: 100%; }
 }
 
 .top-bar .phone:hover,
-.contact-link:hover { text-decoration: underline; }
+.contact-link:hover,
+.studio-link:hover { text-decoration: underline; }
 
 .lang-links { white-space: nowrap; }
 
